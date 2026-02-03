@@ -1,5 +1,5 @@
 # 💫 About Me:
-🚧 Building backend-heavy web apps with real-world use cases.<br>🤝 Open to collaborating on web dev, backend, and ML projects.<br>🛠️ Looking for guidance on system design and scalable architecture.<br>🌱 Learning advanced backend concepts and modern frameworks.<br>📍 Based in Delhi, India<br>
+🚧 Building backend focused web apps with real-world use cases.<br>🤝 Open to collaborating on web dev, backend, and ML projects.<br>🛠️ Looking for guidance on system design and scalable architecture.<br>🌱 Learning advanced backend concepts and modern frameworks.<br>📍 Based in Delhi, India<br>
 
 
 ## 🌐 Socials:
