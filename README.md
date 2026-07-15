@@ -17,7 +17,6 @@
 - 🏥 Recently worked at **Eazotel**, building WhatsApp/Exotel/Google Ads integrations for a multi-client hospitality platform
 - 🌱 Comfortable across the backend stack: **Node.js, Express.js, MongoDB, REST APIs, JWT/OAuth, Webhooks, Socket.IO**
 - 🏆 National Finalist, BrAINWARS 2026 (Bain Capability Network) — Top 20 teams nationwide
-- ♟️ Also captain a chess team on the side — led it to 3rd place in Div. 22 of the ICCL
 
 ---
 
