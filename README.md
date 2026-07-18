@@ -12,7 +12,7 @@
 
 ### 🚀 About Me
 
-- 🎓 B.Tech. Computer Science at **VIT Bhopal** — CGPA 8.71
+- 🎓 B.Tech. Computer Science at **VIT Bhopal**
 - 💼 Backend-focused developer with production experience building **multi-tenant SaaS systems**
 - 🏥 Recently worked at **Eazotel**, building WhatsApp/Exotel/Google Ads integrations for a multi-client hospitality platform
 - 🌱 Comfortable across the backend stack: **Node.js, Express.js, MongoDB, REST APIs, JWT/OAuth, Webhooks, Socket.IO**
