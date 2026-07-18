@@ -12,7 +12,7 @@
 
 ### 🚀 About Me
 
-- 🎓 B.Tech. Computer Science (Health Informatics) at **VIT Bhopal** — CGPA 8.71
+- 🎓 B.Tech. Computer Science at **VIT Bhopal** — CGPA 8.71
 - 💼 Backend-focused developer with production experience building **multi-tenant SaaS systems**
 - 🏥 Recently worked at **Eazotel**, building WhatsApp/Exotel/Google Ads integrations for a multi-client hospitality platform
 - 🌱 Comfortable across the backend stack: **Node.js, Express.js, MongoDB, REST APIs, JWT/OAuth, Webhooks, Socket.IO**
@@ -80,8 +80,6 @@
 ### 💼 Experience Highlights
 
 - **Software Development Intern @ Eazotel** (Nov 2025 – Jan 2026) — Built multi-tenant backend architecture with secure webhooks, Meta OAuth onboarding, and provider abstraction for hotel WhatsApp Business integrations, supporting 100+ automated messages/calls daily.
-- **Web Dev Core Member @ TEDx VIT Bhopal** — Led backend development for the club's event site, handling 500+ registrations.
-- **Core Technical Team @ Microsoft Technical Club** — Co-organized CodeGaruda 2025 (600+ registrations); led workshops for 1,000+ students.
 
 ---
 
