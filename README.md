@@ -55,20 +55,6 @@
 </p>
 
 ---
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Puranjay10&show_icons=true&theme=default" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Puranjay10&theme=default" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Puranjay10&layout=compact" />
-</p>
-
----
-
 ### 📌 Featured Projects
 
 - **[VyaaparBill](https://github.com/Puranjay10/vyaaparbill)** ([Live Demo](https://vyaapar-bill.vercel.app/)) — Business management platform (inventory, suppliers, sales) with JWT auth and multi-user data isolation. Includes an AI-powered invoice processing microservice (FastAPI + Tesseract OCR + Gemini API) that extracts structured data from GST invoice PDFs and auto-generates compliant invoices. *Node.js, Express.js, MongoDB, FastAPI, Python, Gemini API*
